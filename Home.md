@@ -34,7 +34,7 @@ ln -sf /opt/x86_64-linux-musl-cross/bin/x86_64-linux-musl-as /bin/x86_64-linux-g
 ```
 3. Clone the git repository and build the compiler:
 ```
-git clone https://github.com/khordadi/popcorn-compiler-alpine
+git clone https://github.com/systems-nuts/popcorn-compiler-alpine
 cd popcorn-compiler-alpine
 ./install_compiler.py --install-all
 ```
